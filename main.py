@@ -25,4 +25,4 @@ print("Thống kê:")
 print(df['anomaly'].value_counts())
 
 print("\nMột số dòng bất thường:")
-print(df[df['anomaly'] == -1].head())
+print(df[df['anomaly'] == -1].head())vd
